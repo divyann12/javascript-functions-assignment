@@ -129,7 +129,7 @@ function getStudentResult(name, marks, attendence){
         return `${name} passed the course`;
     }
     else{
-        return name,`${name} did not passed the course`;
+        return `${name} did not passed the course`;
     }
 }
 console.log(getStudentResult("Rishi", 60, 75));
